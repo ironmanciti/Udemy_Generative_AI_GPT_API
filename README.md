@@ -1,10 +1,9 @@
-# Generative AI 3Days
+# Generative AI 
 
-OpenAI API를 활용한 생성형 AI 실습 프로젝트 (3일 과정)
+OpenAI API를 활용한 생성형 AI 실습 프로젝트 
 
 ## 커리큘럼
 
-### Day 1 - AI 기초 및 언어 모델 이해
 | 노트북 | 주제 |
 |--------|------|
 | `010_embedding.ipynb` | 임베딩(Embedding) 개념 및 실습 |
@@ -12,7 +11,6 @@ OpenAI API를 활용한 생성형 AI 실습 프로젝트 (3일 과정)
 | `151_autoregressive_language_generation_ClovaX.ipynb` | ClovaX를 활용한 언어 생성 |
 | `160_Interacting_CLIP.ipynb` | CLIP 모델 활용 (텍스트-이미지 연결) |
 
-### Day 2 - OpenAI API 활용
 | 노트북 | 주제 |
 |--------|------|
 | `200_Text_Generation-Prompts.ipynb` | 텍스트 생성 및 프롬프트 엔지니어링 |
@@ -23,7 +21,6 @@ OpenAI API를 활용한 생성형 AI 실습 프로젝트 (3일 과정)
 | `235_Reasoning.ipynb` | 추론 (Reasoning) |
 | `250_Streaming.ipynb` | 스트리밍 API 응답 |
 
-### Day 3 - 멀티모달 및 고급 활용
 | 노트북 | 주제 |
 |--------|------|
 | `310_Image_Generation.ipynb` | 이미지 생성 |
@@ -32,16 +29,7 @@ OpenAI API를 활용한 생성형 AI 실습 프로젝트 (3일 과정)
 | `700_Agents_Overview.ipynb` | AI 에이전트 개요 |
 | `701_Agent_Chatbot.py` | 에이전트 챗봇 구현 |
 
-## 프로젝트 구조
 
-```
-├── data/                # 실습 데이터 (CSV, PDF, 이미지, 오디오)
-├── 재무제표/             # 재무제표 데이터 (PDF, TXT)
-└── .env_sample          # 환경변수 샘플 (API 키 설정)
-```
 
-## 환경 설정
 
-1. `.env_sample`을 `.env`로 복사 후 API 키 설정
-2. 필요한 패키지 설치: `openai`, `python-dotenv`, `tiktoken`, `chromadb` 등
-"# Udemy_Generative_AI_GPT_API" 
+
